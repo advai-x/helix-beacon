@@ -1,10 +1,14 @@
 # Helix Beacon
 
+**[Download for Mac · v0.2.0](https://github.com/advai-x/helix-beacon/releases/tag/v0.2.0)**
+
+Under **Assets**, download the `.dmg` installer. A SHA-256 checksum file is also available there.
+
+## About
+
 Helix Beacon helps you discover devices running Beacon on the same local network and inspect their hostnames, IP addresses, and advertised service ports. It runs on Mac, iPhone, and iPad. The Mac app also exposes discovery data to local CLI and MCP clients.
 
-## Downloads
-
-Packaged downloads will be available through [GitHub Releases](https://github.com/advai-x/helix-beacon/releases) when published. This public repository contains product documentation. The Helix Beacon application source is maintained separately.
+This public repository contains product documentation. The Helix Beacon application source is maintained separately.
 
 ## Support and privacy
 
