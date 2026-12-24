@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="assets/helix-beacon-icon.png" alt="Helix Beacon app icon" width="112">
+  <img src="assets/helix-beacon-feature-overview.png" alt="Helix Beacon — find your devices and connect from anywhere" width="100%">
 </p>
-
-<h1 align="center">Helix Beacon</h1>
 
 <p align="center">
   <a href="https://github.com/advai-x/helix-beacon/releases/tag/v0.2.0"><img alt="GitHub release v0.2.0" src="https://img.shields.io/badge/release-v0.2.0-0A7F83"></a>
@@ -23,6 +21,23 @@ Helix Beacon helps you discover nearby devices and connect to your own devices a
 - **See your devices across networks.** Sign in with the same Passport account and connect Beacon’s built-in WireGuard tunnel. Discoverable devices on the account appear in your device list with their remote status.
 - **Open an SSH session.** From a device’s details on Mac, copy an SSH command or open Terminal. Use a reachable LAN address or the Beacon tunnel. Tunnel access requires a TCP port grant from the device hosting the service.
 - **Work with local tools.** Use the Mac CLI or enable the local MCP server under **Settings → MCP** to access device, network, and activity information.
+
+## Beacon in action
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/helix-beacon-local-discovery.png" alt="Helix Beacon shows nearby devices, hostnames, and a discoverability switch" width="100%">
+      <br><strong>Discover nearby devices</strong><br>
+      View device details and give devices aliases to recognize them at a glance.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/helix-beacon-remote-ssh.png" alt="Helix Beacon offers Open Terminal and Copy SSH command for a device over the Beacon tunnel" width="100%">
+      <br><strong>Connect over SSH</strong><br>
+      Open Terminal or copy an SSH command for a device you are authorized to access.
+    </td>
+  </tr>
+</table>
 
 ## Download
 
